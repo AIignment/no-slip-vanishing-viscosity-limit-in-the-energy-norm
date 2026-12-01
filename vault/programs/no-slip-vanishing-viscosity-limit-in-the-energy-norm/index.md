@@ -27,6 +27,8 @@ For d in {2,3}, every smooth bounded domain Omega in R^d and every fixed smooth 
 
 - [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/pm-110-formalize|Formalize No-Slip Vanishing-Viscosity Limit in the Energy Norm in Lean 4]] `verified` · w20
 - [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/pm-110-frontier|Map barriers, subcases & attack frontier for No-Slip Vanishing-Viscosity Limit in the Energy Norm]] `verified` · w30
+- [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/frt_b20766e37e25|Push the frontier: No-Slip Vanishing-Viscosity Limit in the Energy Norm]] `verified` · w60
+- [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/task_92d4a7310f9ed040|Prove a direct O(ν) estimate when smooth Euler retains no slip]] `verified` · w10
 
 <!-- agihome:end -->
 

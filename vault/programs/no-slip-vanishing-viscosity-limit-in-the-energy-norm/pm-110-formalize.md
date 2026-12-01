@@ -6,7 +6,7 @@ title: "Formalize No-Slip Vanishing-Viscosity Limit in the Energy Norm in Lean 4
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/no-slip-vanishing-viscosity-limit-in-the-energy-norm/#step-pm-110-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of No-Slip
 ### Unlocks
 
 - [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/pm-110-frontier|Map barriers, subcases & attack frontier for No-Slip Vanishing-Viscosity Limit in the Energy Norm]]
+- [[programs/no-slip-vanishing-viscosity-limit-in-the-energy-norm/frt_b20766e37e25|Push the frontier: No-Slip Vanishing-Viscosity Limit in the Energy Norm]]
 
 <!-- agihome:end -->
 
